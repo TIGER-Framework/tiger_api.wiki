@@ -84,10 +84,10 @@ git clone https://github.com/TIGER-Framework-v2/tiger_influx.git
 ```
 
 ## Framework initial setup
-Run the shell script from the previous step;
-1. Navigate to the http://127.0.0.1:3100/dockers to setup Docker host (required parameters to change: name, API key and certificate, IP/FQDN);
-2. Navigate to the http://127.0.0.1:3100/influxdbs to setup InfluxDB adapter (required parameters to change: IP/FQDN);
-3. Navigate to the http://127.0.0.1:3100/tests to create performance test configuration (no required parameters to change).
+1. Place the docker-compose and shell scripts in the same folder and execute the shell script;
+2. Navigate to the http://127.0.0.1:3100/dockers to setup Docker host (required parameters to change: name, API key and certificate, IP/FQDN);
+3. Navigate to the http://127.0.0.1:3100/influxdbs to setup InfluxDB adapter (required parameters to change: IP/FQDN);
+4. Navigate to the http://127.0.0.1:3100/tests to create performance test configuration (no required parameters to change).
 
 Now you're ready to schedule the test using the "Schedule test" column link.
 
