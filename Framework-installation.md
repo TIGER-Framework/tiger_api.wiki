@@ -88,5 +88,6 @@ Run the shell script from the previous step;
 1. Navigate to the http://127.0.0.1:3100/dockers to setup Docker host (required parameters to change: name, API key and certificate, IP/FQDN);
 2. Navigate to the http://127.0.0.1:3100/influxdbs to setup InfluxDB adapter (required parameters to change: IP/FQDN);
 3. Navigate to the http://127.0.0.1:3100/tests to create performance test configuration (no required parameters to change).
+
 Now you're ready to schedule the test using the "Schedule test" column link.
 
