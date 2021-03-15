@@ -3,10 +3,10 @@
 ## Required software setup
 
 ### Install Docker and Docker Compose
-Please, install [Docker engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) to run the Framework containers and automated of the services deployment.
+Install [Docker engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) to run the Framework containers and automated of the services deployment.
 
 ### Docker API setup
-Please, [generate Docker API certificates](https://docs.docker.com/engine/security/protect-access/) for the secure remote control of the engine.
+[Generate Docker API certificates](https://docs.docker.com/engine/security/protect-access/) for the secure remote control of the engine.
 As an alternative to the official documentation the certificates can be generated using the [Docker container published by our team](https://github.com/TIGER-Framework-v2/tiger_certs_generator).
 
 ## Framework installation
@@ -85,8 +85,8 @@ git clone https://github.com/TIGER-Framework-v2/tiger_influx.git
 
 ## Framework initial setup
 Run the shell script from the previous step;
-Navigate to the http://127.0.0.1:3100/dockers to setup Docker host (required parameters to change: name, API key and certificate, IP/FQDN);
-Navigate to the http://127.0.0.1:3100/influxdbs to setup InfluxDB adapter (required parameters to change: IP/FQDN);
-Navigate to the http://127.0.0.1:3100/tests to create performance test configuration (no required parameters to change).
+1. Navigate to the http://127.0.0.1:3100/dockers to setup Docker host (required parameters to change: name, API key and certificate, IP/FQDN);
+2. Navigate to the http://127.0.0.1:3100/influxdbs to setup InfluxDB adapter (required parameters to change: IP/FQDN);
+3. Navigate to the http://127.0.0.1:3100/tests to create performance test configuration (no required parameters to change).
 Now you're ready to schedule the test using the "Schedule test" column link.
 
