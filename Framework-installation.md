@@ -13,7 +13,7 @@ As an alternative to the official documentation the certificates can be generate
 
 ### Docker Compose file
 Create **docker-compose.yml** file with the following content and **change initial passwords** in it:
-`
+```
 version: '3'
 services:
   tiger_jmeter:
@@ -70,18 +70,18 @@ services:
       - tiger_jmeter
       - db
       - influxdb
-`
+```
 
 ### GitHub repositories setup and services composition
 Create the **install.sh** script with the following content and execute it:
-`
+```
 git clone https://github.com/TIGER-Framework/tiger_api.git
 cd tiger_api
 git checkout v0.1
 git pull origin v0.1
 cd ../
 git clone https://github.com/TIGER-Framework-v2/tiger_influx.git
-`
+```
 
 ## Framework initial setup
 Run the shell script from the previous step;
